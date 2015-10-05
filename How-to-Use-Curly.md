@@ -5,7 +5,7 @@ When you start Curly the Connection tab will be open with empty fields prompting
 
 ![Connection successful](https://raw.githubusercontent.com/badvision/curly/master/doc/images/connected.png)
 
-If you need to diagnose any connection issues, brief error messages are provided in the UI but opening the program from the command-line method (described above) will allow you access to more detailed application log messages.
+If you need to diagnose any connection issues, brief error messages are provided in the UI but opening the program from the command-line method (described in the "How to Start Curly" page) will allow you access to more detailed application log messages.
 
 # Defining actions
 ![Actions tab](https://raw.githubusercontent.com/badvision/curly/master/doc/images/actions-tab-blank.png)
