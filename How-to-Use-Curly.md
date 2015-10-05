@@ -21,5 +21,14 @@ Action variables are defined within ${...} closures.  You can name the variables
 
 Variables are NOT UNIQUE per each action. If you need to specify different variable values for various actions then you must provide unique variable names for each.  On the other hand, if you want to pass the same value to multiple actions then you can use the same variable name and this will conveniently abide your request.
 
+## Example: Add a node and activate
+In this example two actions were added, but I had to change the variable names to match.  Activating a node generally requires a node path, but the create node task requires a parent path and node name.  In order to use the same variables for both actions, I changed the activation to use ${jcr node}/${node name} instead of the original ${node path}.  Now the same node can be created and the activated without having to specify the path in two different ways.
 
+![Multiple actions](https://raw.githubusercontent.com/badvision/curly/master/doc/images/mutiple-actions.png)
+
+## Other action editing features
+Actions can be deleted by selecting one or more actions and clicking the "Remove Selected" button.  Also, actions can be rearranged using the mouse to drag and drop actions into the new desired order.
+
+## Running a single set of actions
+At the bottom of the actions tab, parameter fields are generated for each unique variable.  You can fill in all of these values and click "Go!" to run the desired actions.  This is useful for quick tasks, but there are cases you will want to run actions multiple times with different values.  For this there is a separate batch mode, described in the next section.
 
