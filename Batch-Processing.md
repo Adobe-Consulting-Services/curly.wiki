@@ -13,7 +13,8 @@ Once the file has opened, you can see all columns (if it's a flat file then ther
 
 ### Important Note: Define your actions before opening the bulk data import wizard!
 
-Once you have imported your data press OK.
+Once you are ready to import your data press OK.
 
-## Working with header rows
+## Tip: Working with header rows
 Some worksheets use one or more header rows at the top.  If you wish to exclude these, select the number of header rows to skip during the import process (generally speaking this is 1 in most cases, sometimes 2 but rarely more than that.)
+
