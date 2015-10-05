@@ -1,4 +1,4 @@
-# Getting connected with Curly
+# Connect to AEM
 ![Connection tab](https://raw.githubusercontent.com/badvision/curly/master/doc/images/connection-tab.png)
 
 When you start Curly the Connection tab will be open with empty fields prompting you to enter correct connection details to proceed.  Once you have filled in the fields and the AEM connection is confirmed, the tab will change from red to green and a success message is presented.
