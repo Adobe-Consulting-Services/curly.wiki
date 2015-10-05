@@ -11,6 +11,8 @@ Click _Choose_ to open the desired data file.  It may be either Text (tab delimi
 
 Once the file has opened, you can see all columns (if it's a flat file then there's only one column).  For each column you can select what variable that column maps to in your actions.  If you do not specify any variable then the field will not be imported.
 
+<img src="https://raw.githubusercontent.com/badvision/curly/master/doc/images/selecting-variables.png" width=50>
+
 ### Important Note: Define your actions before opening the bulk data import wizard!
 
 Once you are ready to import your data press OK.
@@ -18,3 +20,7 @@ Once you are ready to import your data press OK.
 ## Tip: Working with header rows
 Some worksheets use one or more header rows at the top.  If you wish to exclude these, select the number of header rows to skip during the import process (generally speaking this is 1 in most cases, sometimes 2 but rarely more than that.)
 
+## Final verification
+After you have imported your data you can review the data in the Batch tab.  If you are not satisfied you can import a new set of data using the same steps again.  If you are ready to proceed click "Go!" to open a new activity monitor and begin processing the batch.
+
+<a href="https://raw.githubusercontent.com/badvision/curly/master/doc/images/imported-data.png" width=50>
