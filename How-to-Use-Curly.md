@@ -26,9 +26,10 @@ In this example two actions were added, but I had to change the variable names t
 
 ![Multiple actions](https://raw.githubusercontent.com/badvision/curly/master/doc/images/multiple-actions.png)
 
+## Running a single set of actions
+At the bottom of the actions tab, parameter fields are generated for each unique variable.  You can fill in all of these values and click "Go!" to run the desired actions.  This is useful for quick tasks, but there are cases you will want to run actions multiple times with different values.  For this there is a separate batch mode, described in the next section.
+
 ## Other action editing features
 Actions can be deleted by selecting one or more actions and clicking the "Remove Selected" button.  Also, actions can be rearranged using the mouse to drag and drop actions into the new desired order.
 
-## Running a single set of actions
-At the bottom of the actions tab, parameter fields are generated for each unique variable.  You can fill in all of these values and click "Go!" to run the desired actions.  This is useful for quick tasks, but there are cases you will want to run actions multiple times with different values.  For this there is a separate batch mode, described in the next section.
 
