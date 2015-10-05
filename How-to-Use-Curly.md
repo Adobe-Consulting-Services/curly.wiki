@@ -22,7 +22,7 @@ Action variables are defined within ${...} closures.  You can name the variables
 Variables are NOT UNIQUE per each action. If you need to specify different variable values for various actions then you must provide unique variable names for each.  On the other hand, if you want to pass the same value to multiple actions then you can use the same variable name and this will conveniently abide your request.
 
 ## Example: Add a node and activate
-In this example two actions were added, but I had to change the variable names to match.  Activating a node generally requires a node path, but the create node task requires a parent path and node name.  In order to use the same variables for both actions, I changed the activation to use ${jcr node}/${node name} instead of the original ${node path}.  Now the same node can be created and the activated without having to specify the path in two different ways.
+In this example two actions were added, but I had to change the variable names to match.  Activating a node generally requires a node path, but the create node task requires a parent path and node name.  In order to use the same variables for both actions, I changed the activation command to use ${jcr node}/${node name} instead of the original ${node path}.  Now the same node can be created and then activated without having to specify the path in two different ways.
 
 ![Multiple actions](https://raw.githubusercontent.com/badvision/curly/master/doc/images/multiple-actions.png)
 
