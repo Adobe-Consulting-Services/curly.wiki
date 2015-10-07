@@ -7,7 +7,7 @@ While the commands are being processed, a live status is offered and the report 
 
 <img src="https://raw.githubusercontent.com/badvision/curly/master/doc/images/activity-monitor-running.png" width=250>
 
-After the report has completed, final status is provided.  Fail means that one or more actions failed and you can change the report type to detailed to review all processed commands and determine which ones failed.  
+After the report has completed, final status is provided.  "Fail" status means that one or more actions failed and you can change the report type to detailed to review all processed commands and determine which ones failed and in most cases some kind of failure message offered by the product.  
 
 <img src="https://raw.githubusercontent.com/badvision/curly/master/doc/images/activity-monitor-complete.png" width=250>
 
