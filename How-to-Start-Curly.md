@@ -1,4 +1,9 @@
-# Building from source
+## Downloading
+If you want to download Curly you can find version 1.0 (here)[https://github.com/badvision/curly/releases/download/1.0/Curly-1.0.zip]
+
+New releases will be created from time to time as functionality and bug fixes are added, so you are encouraged to build a copy off of the master branch if you want to try out any new features or fixes.   Pull requests and issue reports are encouraged as well.
+
+## Building from source
 Curly is structured as a maven project and also provides additional support files for Netbeans users.  You may either import the project to the IDE of your choice or you can also build from command-line if you have Maven 3+ and Java 8+ installed already.
 
 From the command line, change to the base path of the project folder and type: _mvn install_
