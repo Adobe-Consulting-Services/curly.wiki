@@ -15,7 +15,9 @@ The next tab allows you to add one or more actions, where each action correspond
 ![Action editor](https://raw.githubusercontent.com/badvision/curly/master/doc/images/action-editor.png)
 
 The action editor dialog allows you to select from many pre-defined actions or add your own from scratch.  The name is shown elsewhere in the user interface (and reporting) so it's important you adjust the name to be as descriptive but brief as possible.  The description field is for your convenience and only appears in this screen and on the actions tab if you hover over an action for a few seconds (as a tooltip).
+
 Delay before start allows you to throttle large batch operations, and is very handy for running large operations against a production server so you don't disrupt normal activity.
+
 Error behavior determines what should happen if the command is unsuccessful, either because the server did not respond or if it returns a processing error response.  This is explained in greater detail below.
 
 ## Variables
@@ -25,6 +27,7 @@ Variables are NOT UNIQUE per each action. If you need to specify different varia
 
 ## Error Behavior options
 ![Error Behavior](https://raw.githubusercontent.com/badvision/curly/master/doc/images/error-handling.png)
+
 Error behavior allows you to specify what should occur when an error is detected during the run.  The default is to use the Global setting, which is selected from the Options menu at the top of the main window.  Other options include:
 - Log errors only (ignore): This means that errors are tolerated and noted in the report but the next action will be processed
 - Log error and skip row: This means all following actions will not be processed.  A batch will continue to be processed but no more actions for the current row will be performed.
