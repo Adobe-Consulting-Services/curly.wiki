@@ -14,7 +14,7 @@ At any point, the user clicks on the "Add Favorite" button at the bottom of the 
 In addition to saving custom actions, this feature allows you to move your favorite actions to the top of the action drop down list for simplifying the work of using your favorite actions.  All favorites are indicated in lists using gold star indicators.
 
 ### TIP: Reverting custom favorite settings
-You can favorite a pre-defined action without making changes to it as well.  If you make changes to the action without changing its name then the favorite will always reflect your changes, such that if you want to revert you will have remove the favorite, create a new action with the defaults, and then add it as a favorite again.
+You can favorite a pre-defined action without making changes to it as well.  If you make changes to the action without changing its name then the favorite will always reflect your changes.  If you want to revert back to defaults, remove the favorite using the "Remove favorite" button, create a new action with the defaults, and then add it as a favorite again.
 
 ## Load/Save action sequences
 ![Save Actions](https://raw.githubusercontent.com/badvision/curly/master/doc/images/save-action-sequence.png)
