@@ -1,4 +1,4 @@
-Example: Activating trees of content
+**Example: Activating trees of content
 It is possible to activate a single content tree from the miscadmin tools, but in this case it is necessary to activate a few trees and keep tabs on the progress.
 ![Create action](https://raw.githubusercontent.com/badvision/curly/master/doc/images/ex1.1.png)
 
