@@ -23,12 +23,11 @@ If the data has any header rows to be ignored, select the desired number of rows
 
 After confirming everything looks correct, press OK to import the data.
 ![Data imported](https://raw.githubusercontent.com/badvision/curly/master/doc/images/ex1.6.png)
-Once import has completed, the batch tab should be populated with the data.  Press GO! at the bottom of the screen to get started.
 
+Once import has completed, the batch tab should be populated with the data.  Press GO! at the bottom of the screen to get started.
 ![In progress](https://raw.githubusercontent.com/badvision/curly/master/doc/images/ex1.7.png)
 
 In the Activity Monitor window, the process starts once the GO button is clicked.  It may take some time to update the runtime status because bulk activation is not always very fast, especially if the specified node has a lot of children and grandchildren, etc.  Once a few items have been completed, the "Time Remaining" estimate can be properly calculated.
-
 ![Finished](https://raw.githubusercontent.com/badvision/curly/master/doc/images/ex1.8.png)
 
 Once the bulk process has finished, you can change the report style to a more detailed view if you need to examine any possible failures.
