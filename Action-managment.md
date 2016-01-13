@@ -12,6 +12,7 @@ In this example, a new action is created based on the "Upload a package AND inst
 At any point, the user clicks on the "Add Favorite" button at the bottom of the window.  This marks the action as a favorite, and any future changes to this action will be reflected in the favorites copy as well.
 
 ![Top of the list](https://raw.githubusercontent.com/badvision/curly/master/doc/images/favorite-in-list.png)
+
 In addition to saving custom actions, this feature allows you to move your favorite actions to the top of the action drop down list for simplifying the work of using your favorite actions.  All favorites are indicated in lists using gold star indicators.
 
 ### TIP: Reverting custom favorite settings
@@ -19,6 +20,7 @@ You can favorite a pre-defined action without making changes to it as well.  If 
 
 ## Load/Save action sequences
 ![Save Actions](https://raw.githubusercontent.com/badvision/curly/master/doc/images/save-action-sequence.png)
+
 Action lists can be of any length, and setting up these lists can be time-consuming.  In order to retain action lists and load them again on another Curly session, use the "Save action sequence" selection from the File menu to save the actions as an XML file.  Later on you can load the actions back using "Open action sequence"
 
 *Important note:* The variable settings are not retained when you save action sequences, but you can edit actions to place default values in the variables.  The default values are retained since they are part of the commands defined in actions.
