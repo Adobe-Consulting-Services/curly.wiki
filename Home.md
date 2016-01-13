@@ -6,3 +6,4 @@ The links on the right side of the page provide illustrations and guidance on us
 * How to Use Curly
 * Batch Processing
 * Reporting
+* Action Management
