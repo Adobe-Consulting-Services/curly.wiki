@@ -1,5 +1,5 @@
 ## Downloading
-If you want to download Curly you can get version 1.0 here: >> [DOWNLOAD](https://github.com/badvision/curly/releases/download/1.0/Curly-1.0.zip) <<
+If you want to download Curly you can get the latest release here: >> [DOWNLOAD](https://github.com/badvision/curly/releases/download/2.0-rc1/Curly-2.0-SNAPSHOT.jar) <<
 
 New releases will be created from time to time as functionality and bug fixes are added, so you are encouraged to build a copy off of the master branch if you want to try out any new features or fixes.   Pull requests and issue reports are encouraged as well.
 
