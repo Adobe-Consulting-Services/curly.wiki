@@ -1,5 +1,3 @@
-## Action management
-
 The 2.0 version of Curly introduced additional action management features:
 - Favorites: Commonly-used actions, including custom actions, can be retained and are easier to find
 - Load/Save action sequences: This allows a set of actions to be reused across curly sessions
